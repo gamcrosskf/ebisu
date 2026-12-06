@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "ebisu:block/glyph_eye",
+    "side": "ebisu:block/cut_mars_sandstone",
+    "top": "ebisu:block/cut_mars_sandstone"
+  }
+}
