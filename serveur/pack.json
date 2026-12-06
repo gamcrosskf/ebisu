@@ -8,17 +8,17 @@
 		"name": "Serveur Ebisu",
 		"address": ""
 	},
-	"ebisu": "1.2.0",
+	"ebisu": "1.2.1",
 	"mods": [
 		{
 			"id": "ebisu",
 			"name": "Ebisu",
-			"version": "1.2.0",
+			"version": "1.2.1",
 			"folder": "mods",
-			"file": "ebisu-1.2.0.jar",
-			"url": "https://github.com/gamcrosskf/ebisu/releases/download/v1.2.0/ebisu-1.2.0.jar",
-			"sha256": "0023333ebe9180947f5188477efd5e15309f0b823d23750caa2e46119e417dc2",
-			"size": 93537551
+			"file": "ebisu-1.2.1.jar",
+			"url": "https://github.com/gamcrosskf/ebisu/releases/download/v1.2.1/ebisu-1.2.1.jar",
+			"sha256": "03647c471c5775a518fa444a6d85ece1fe30604509aa478a89b9e51b1a775e7b",
+			"size": 114095944
 		},
 		{
 			"id": "fabric-api",
