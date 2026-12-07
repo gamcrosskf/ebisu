@@ -8,17 +8,17 @@
 		"name": "Serveur Ebisu",
 		"address": ""
 	},
-	"ebisu": "1.2.1",
+	"ebisu": "1.2.2",
 	"mods": [
 		{
 			"id": "ebisu",
 			"name": "Ebisu",
-			"version": "1.2.1",
+			"version": "1.2.2",
 			"folder": "mods",
-			"file": "ebisu-1.2.1.jar",
-			"url": "https://github.com/gamcrosskf/ebisu/releases/download/v1.2.1/ebisu-1.2.1.jar",
-			"sha256": "03647c471c5775a518fa444a6d85ece1fe30604509aa478a89b9e51b1a775e7b",
-			"size": 114095944
+			"file": "ebisu-1.2.2.jar",
+			"url": "https://github.com/gamcrosskf/ebisu/releases/download/v1.2.2/ebisu-1.2.2.jar",
+			"sha256": "10fe39bb54943e13b650f08932d4502430b137582dd844ce23fa4cada59013db",
+			"size": 113936945
 		},
 		{
 			"id": "fabric-api",
@@ -63,12 +63,12 @@
 		{
 			"id": "sodium",
 			"name": "Sodium",
-			"version": "0.9.3+mc26.3",
+			"version": "0.9.4+mc26.3",
 			"folder": "mods",
-			"file": "sodium-fabric-0.9.3+mc26.3.jar",
-			"url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
-			"sha256": "c06c5f94b4ac23b8057ad59dbe5323cc7af91494a060f35f8edcf7c081a5194d",
-			"size": 1914989
+			"file": "sodium-fabric-0.9.4+mc26.3.jar",
+			"url": "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar",
+			"sha256": "eaabe835d00c45d27fecdaeb41f4a1d8b2152882619f8732b0f4a8c79667462f",
+			"size": 1918734
 		},
 		{
 			"id": "iris",
@@ -251,16 +251,6 @@
 			"size": 254959
 		},
 		{
-			"id": "yet_another_config_lib_v3",
-			"name": "YetAnotherConfigLib",
-			"version": "3.9.7+26.3-fabric",
-			"folder": "mods",
-			"file": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-			"url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
-			"sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
-			"size": 1125377
-		},
-		{
 			"id": "fabric-language-kotlin",
 			"name": "Fabric Language Kotlin",
 			"version": "1.14.4+kotlin.2.5.0",
@@ -269,6 +259,16 @@
 			"url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
 			"sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
 			"size": 8344584
+		},
+		{
+			"id": "yet_another_config_lib_v3",
+			"name": "YetAnotherConfigLib",
+			"version": "3.9.7+26.3-fabric",
+			"folder": "mods",
+			"file": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+			"url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
+			"sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
+			"size": 1125377
 		}
 	]
 }
