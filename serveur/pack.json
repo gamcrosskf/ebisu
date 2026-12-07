@@ -8,17 +8,17 @@
 		"name": "Serveur Ebisu",
 		"address": ""
 	},
-	"ebisu": "1.2.2",
+	"ebisu": "1.2.3",
 	"mods": [
 		{
 			"id": "ebisu",
 			"name": "Ebisu",
-			"version": "1.2.2",
+			"version": "1.2.3",
 			"folder": "mods",
-			"file": "ebisu-1.2.2.jar",
-			"url": "https://github.com/gamcrosskf/ebisu/releases/download/v1.2.2/ebisu-1.2.2.jar",
-			"sha256": "10fe39bb54943e13b650f08932d4502430b137582dd844ce23fa4cada59013db",
-			"size": 113936945
+			"file": "ebisu-1.2.3.jar",
+			"url": "https://github.com/gamcrosskf/ebisu/releases/download/v1.2.3/ebisu-1.2.3.jar",
+			"sha256": "eaef24310f5e885dad1715b5b1e560549804237ee7811d6622e13b03c0a66844",
+			"size": 115034469
 		},
 		{
 			"id": "fabric-api",
@@ -251,16 +251,6 @@
 			"size": 254959
 		},
 		{
-			"id": "fabric-language-kotlin",
-			"name": "Fabric Language Kotlin",
-			"version": "1.14.4+kotlin.2.5.0",
-			"folder": "mods",
-			"file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
-			"url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
-			"sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
-			"size": 8344584
-		},
-		{
 			"id": "yet_another_config_lib_v3",
 			"name": "YetAnotherConfigLib",
 			"version": "3.9.7+26.3-fabric",
@@ -269,6 +259,16 @@
 			"url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
 			"sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
 			"size": 1125377
+		},
+		{
+			"id": "fabric-language-kotlin",
+			"name": "Fabric Language Kotlin",
+			"version": "1.14.4+kotlin.2.5.0",
+			"folder": "mods",
+			"file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+			"url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+			"sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
+			"size": 8344584
 		}
 	]
 }
