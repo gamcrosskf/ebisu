@@ -63,12 +63,12 @@
 		{
 			"id": "sodium",
 			"name": "Sodium",
-			"version": "0.9.4+mc26.3",
+			"version": "0.9.3+mc26.3",
 			"folder": "mods",
-			"file": "sodium-fabric-0.9.4+mc26.3.jar",
-			"url": "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar",
-			"sha256": "eaabe835d00c45d27fecdaeb41f4a1d8b2152882619f8732b0f4a8c79667462f",
-			"size": 1918734
+			"file": "sodium-fabric-0.9.3+mc26.3.jar",
+			"url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
+			"sha256": "c06c5f94b4ac23b8057ad59dbe5323cc7af91494a060f35f8edcf7c081a5194d",
+			"size": 1914989
 		},
 		{
 			"id": "iris",
