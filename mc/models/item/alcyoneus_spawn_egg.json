@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ebisu:item/alcyoneus_spawn_egg"
+  }
+}

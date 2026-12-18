@@ -8,17 +8,17 @@
 		"name": "Serveur Ebisu",
 		"address": ""
 	},
-	"ebisu": "1.2.4",
+	"ebisu": "1.3.0",
 	"mods": [
 		{
 			"id": "ebisu",
 			"name": "Ebisu",
-			"version": "1.2.4",
+			"version": "1.3.0",
 			"folder": "mods",
-			"file": "ebisu-1.2.4.jar",
-			"url": "https://github.com/gamcrosskf/ebisu/releases/download/v1.2.4/ebisu-1.2.4.jar",
-			"sha256": "e27bfb2ebb1f3dd703c336e0675a7e3ad5551f3218e0927c0e8e8b4bb7e75be1",
-			"size": 85887568
+			"file": "ebisu-1.3.0.jar",
+			"url": "https://github.com/gamcrosskf/ebisu/releases/download/v1.3.0/ebisu-1.3.0.jar",
+			"sha256": "aa49b6eff4238fbb0f5812e380fb3bb51089bce1fba79503cfacbb481210ca16",
+			"size": 90911399
 		},
 		{
 			"id": "fabric-api",
@@ -33,12 +33,12 @@
 		{
 			"id": "roughlyenoughitems",
 			"name": "Roughly Enough Items",
-			"version": "26.3.824",
+			"version": "26.3.825",
 			"folder": "mods",
-			"file": "RoughlyEnoughItems-26.3.824.jar",
-			"url": "https://cdn.modrinth.com/data/nfn13YXA/versions/rKsAE6bX/RoughlyEnoughItems-26.3.824.jar",
-			"sha256": "18e03267249f61b7cc1418be3824ae5da4a12d9e713fc989481b6a87efafee12",
-			"size": 2421605
+			"file": "RoughlyEnoughItems-26.3.825.jar",
+			"url": "https://cdn.modrinth.com/data/nfn13YXA/versions/z1eONSUZ/RoughlyEnoughItems-26.3.825.jar",
+			"sha256": "3730d59fa662a9ebe67f41dc9a7c0cf7216c3026579b2a91c35eb47ec88a0190",
+			"size": 2421994
 		},
 		{
 			"id": "architectury",
@@ -53,12 +53,12 @@
 		{
 			"id": "cloth-config",
 			"name": "Cloth Config v26.3",
-			"version": "26.3.161",
+			"version": "26.3.172",
 			"folder": "mods",
-			"file": "cloth-config-fabric-26.3.161.jar",
-			"url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar",
-			"sha256": "fcc63f434593d996c601402e019476014ed9e7562acefd27f764ead740aef4a4",
-			"size": 1135028
+			"file": "cloth-config-fabric-26.3.172.jar",
+			"url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
+			"sha256": "2e992b7e2311c4c652b64798924f24e021b4207314bc80e3e7a6ee99a0143529",
+			"size": 1135848
 		},
 		{
 			"id": "sodium",
@@ -83,42 +83,42 @@
 		{
 			"id": "sodium-extra",
 			"name": "Sodium Extra",
-			"version": "0.9.6+mc26.3",
+			"version": "0.9.7+mc26.3",
 			"folder": "mods",
-			"file": "sodium-extra-fabric-0.9.6+mc26.3.jar",
-			"url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/OoLJ6law/sodium-extra-fabric-0.9.6%2Bmc26.3.jar",
-			"sha256": "0044309cecf4a20d86131629f6291ee07fcdc47c8341e61d8d8cac8e063c8e8f",
+			"file": "sodium-extra-fabric-0.9.7+mc26.3.jar",
+			"url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar",
+			"sha256": "c36a08cc9a5b1cab3c0063236e422491c4948ecfd70694eebc504a456dc49488",
 			"size": 483057
 		},
 		{
 			"id": "reeses-sodium-options",
 			"name": "Reese's Sodium Options",
-			"version": "2.2.6+mc26.3",
+			"version": "2.2.9+mc26.3",
 			"folder": "mods",
-			"file": "reeses-sodium-options-fabric-2.2.6+mc26.3.jar",
-			"url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/VqOzCvaS/reeses-sodium-options-fabric-2.2.6%2Bmc26.3.jar",
-			"sha256": "404c00305098c8325bf3ec381c940276e0a6390d01ab5f241e6bd0acb2c88bb4",
-			"size": 265955
+			"file": "reeses-sodium-options-fabric-2.2.9+mc26.3.jar",
+			"url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/4J9doNaF/reeses-sodium-options-fabric-2.2.9%2Bmc26.3.jar",
+			"sha256": "cd4fee8282aedcd0b290913515df91e66abfe44b522719bc04bded1a4e5d7158",
+			"size": 269171
 		},
 		{
 			"id": "entityculling",
 			"name": "EntityCulling",
-			"version": "1.12.2",
+			"version": "1.12.3",
 			"folder": "mods",
-			"file": "entityculling-fabric-1.12.2-mc26.3.jar",
-			"url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/42iHT1ru/entityculling-fabric-1.12.2-mc26.3.jar",
-			"sha256": "5b5128d61b1385a6ea193c903491c8cc80e6798c9e5cb376fa0c004b378bf247",
-			"size": 1522839
+			"file": "entityculling-fabric-1.12.3-mc26.3.jar",
+			"url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar",
+			"sha256": "dc282418f8204027b2b5e9ff803b392e45e8739c864c2928260708c731c5808f",
+			"size": 1525400
 		},
 		{
 			"id": "immediatelyfast",
 			"name": "ImmediatelyFast",
-			"version": "1.17.1+26.3",
+			"version": "1.17.2+26.3",
 			"folder": "mods",
-			"file": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
-			"url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/3MP9UR23/ImmediatelyFast-Fabric-1.17.1%2B26.3.jar",
-			"sha256": "4b346661cd0811d98a6df8c9faeb8fafd9326ab88248430e8bec845ef1ff6dca",
-			"size": 99586
+			"file": "ImmediatelyFast-Fabric-1.17.2+26.3.jar",
+			"url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/T5V2fmpY/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar",
+			"sha256": "8a352b89a4c855203dc6e541242e545519b3963947c78b9dc312bbd2fecc898b",
+			"size": 107560
 		},
 		{
 			"id": "moreculling",
@@ -133,32 +133,32 @@
 		{
 			"id": "dynamic_fps",
 			"name": "Dynamic FPS",
-			"version": "3.11.10",
+			"version": "3.11.11",
 			"folder": "mods",
-			"file": "dynamic-fps-3.11.10+minecraft-26.3.0-fabric.jar",
-			"url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Jwq069rR/dynamic-fps-3.11.10%2Bminecraft-26.3.0-fabric.jar",
-			"sha256": "a186d7cdfa3738935cb8425026d118013916fdcfbc060e4397d22368d0bb6594",
-			"size": 189474
+			"file": "dynamic-fps-3.11.11+minecraft-26.3.0-fabric.jar",
+			"url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/czyFT0J7/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar",
+			"sha256": "fc1926f38bae5ef3342993670bec440344634023273635dd964ab292c1481a2a",
+			"size": 189665
 		},
 		{
 			"id": "lambdynlights",
 			"name": "LambDynamicLights",
-			"version": "4.13.0+26.3",
+			"version": "4.13.1+26.3",
 			"folder": "mods",
-			"file": "lambdynamiclights-4.13.0+26.3.jar",
-			"url": "https://cdn.modrinth.com/data/yBW8D80W/versions/rylKnJ4M/lambdynamiclights-4.13.0%2B26.3.jar",
-			"sha256": "b7550288423affed86370acd80d064876d7e256f5489461b7ff7941627552ab2",
-			"size": 1345715
+			"file": "lambdynamiclights-4.13.1+26.3.jar",
+			"url": "https://cdn.modrinth.com/data/yBW8D80W/versions/psn1Sf1S/lambdynamiclights-4.13.1%2B26.3.jar",
+			"sha256": "ef79ac9783939cb65c369fd8c92e4c7ef02bf6b955e433dbf95bd9c92a0532a0",
+			"size": 1345731
 		},
 		{
 			"id": "modmenu",
 			"name": "Mod Menu",
-			"version": "21.0.2",
+			"version": "21.0.3",
 			"folder": "mods",
-			"file": "modmenu-21.0.2.jar",
-			"url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/Gu63yAGP/modmenu-21.0.2.jar",
-			"sha256": "2c2d1f85f74658f550bf8940ff6625ae529a9dd9a780a2dde1149dc3832d16ef",
-			"size": 864098
+			"file": "modmenu-21.0.3.jar",
+			"url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar",
+			"sha256": "159ed0af8af08a012d01c2308ce4de4db084afdb19a585c2f0c704d29bce2b60",
+			"size": 864145
 		},
 		{
 			"id": "appleskin",
@@ -193,12 +193,12 @@
 		{
 			"id": "zoomify",
 			"name": "Zoomify",
-			"version": "2.17.1+mc26.3",
+			"version": "2.17.2+mc26.3",
 			"folder": "mods",
-			"file": "zoomify-2.17.1+mc26.3-universal.jar",
-			"url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/x1VV74PR/zoomify-2.17.1%2Bmc26.3-universal.jar",
-			"sha256": "70907af2a23f6480dcedad4212204e122ae11948bc3d663f6d9babde8d3c0750",
-			"size": 580539
+			"file": "zoomify-2.17.2+mc26.3-universal.jar",
+			"url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar",
+			"sha256": "7e1fa1490c4d14cf7ad28ddbb903b20a0626dade11a16302b9e897b76f080436",
+			"size": 580221
 		},
 		{
 			"id": "complementary-reimagined",
@@ -223,12 +223,12 @@
 		{
 			"id": "bsl-shaders",
 			"name": "BSL Shaders",
-			"version": "10.1.8",
+			"version": "10.1.9",
 			"folder": "shaderpacks",
-			"file": "BSL_v10.1.8.zip",
-			"url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
-			"sha256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5",
-			"size": 1134153
+			"file": "BSL_v10.1.9.zip",
+			"url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip",
+			"sha256": "0bea021966f5762306285c41234e1edb6e096ec0423a4ec5b99307df77a31d16",
+			"size": 1137645
 		},
 		{
 			"id": "makeup-ultra-fast-shaders",
@@ -253,12 +253,12 @@
 		{
 			"id": "yet_another_config_lib_v3",
 			"name": "YetAnotherConfigLib",
-			"version": "3.9.7+26.3-fabric",
+			"version": "3.9.12+26.3-fabric",
 			"folder": "mods",
-			"file": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-			"url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
-			"sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
-			"size": 1125377
+			"file": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+			"url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+			"sha256": "58f92e6ba2aa8953ef173678f77fb75905f45c60896a9c71b22463baacdd7454",
+			"size": 1127152
 		},
 		{
 			"id": "fabric-language-kotlin",
