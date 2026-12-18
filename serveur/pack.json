@@ -83,22 +83,22 @@
 		{
 			"id": "sodium-extra",
 			"name": "Sodium Extra",
-			"version": "0.9.7+mc26.3",
+			"version": "0.9.6+mc26.3",
 			"folder": "mods",
-			"file": "sodium-extra-fabric-0.9.7+mc26.3.jar",
-			"url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar",
-			"sha256": "c36a08cc9a5b1cab3c0063236e422491c4948ecfd70694eebc504a456dc49488",
+			"file": "sodium-extra-fabric-0.9.6+mc26.3.jar",
+			"url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/OoLJ6law/sodium-extra-fabric-0.9.6%2Bmc26.3.jar",
+			"sha256": "0044309cecf4a20d86131629f6291ee07fcdc47c8341e61d8d8cac8e063c8e8f",
 			"size": 483057
 		},
 		{
 			"id": "reeses-sodium-options",
 			"name": "Reese's Sodium Options",
-			"version": "2.2.9+mc26.3",
+			"version": "2.2.6+mc26.3",
 			"folder": "mods",
-			"file": "reeses-sodium-options-fabric-2.2.9+mc26.3.jar",
-			"url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/4J9doNaF/reeses-sodium-options-fabric-2.2.9%2Bmc26.3.jar",
-			"sha256": "cd4fee8282aedcd0b290913515df91e66abfe44b522719bc04bded1a4e5d7158",
-			"size": 269171
+			"file": "reeses-sodium-options-fabric-2.2.6+mc26.3.jar",
+			"url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/VqOzCvaS/reeses-sodium-options-fabric-2.2.6%2Bmc26.3.jar",
+			"sha256": "404c00305098c8325bf3ec381c940276e0a6390d01ab5f241e6bd0acb2c88bb4",
+			"size": 265955
 		},
 		{
 			"id": "entityculling",
